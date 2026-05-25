@@ -1,0 +1,6 @@
+{
+  "name": "RepoPulse",
+  "description": "Git Repository Analyzer that provides insights into commit frequency, code churn, and contributor stats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
